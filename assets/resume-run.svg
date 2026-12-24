@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 288" width="1120" height="288" role="img" aria-labelledby="title desc">
+  <title id="title">Xiongwei Xiao · Agent systems engineer</title>
+  <desc id="desc">Strands SDK pull request 5474. A paused run keeps its state after invalid input and resumes on retry.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.1" fill="#374237"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0" stroke="#50604b" stroke-width="2"/>
+    </pattern>
+    <path id="plus" d="M-6 0H6M0 -6V6" stroke="#85927f" stroke-width="1.5"/>
+    <style>
+      text {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .name {font-family: 'Helvetica Neue',Arial,sans-serif; font-weight:700;letter-spacing:-3.3px}
+      @media (max-width: 560px) {
+        #trace {display:none}
+        #id {transform:translate(120px,-69px) scale(1.48)}
+      }
+    </style>
+  </defs>
+  <rect width="1120" height="288" rx="16" fill="#101410"/>
+  <rect x="16" y="16" width="1088" height="256" fill="url(#grid)" opacity=".72"/>
+  <g fill="#c1ff61" id="id">
+    <path d="M54 65h9l10 11-10 11h-9l10-11zM75 82h16v5H75z"/>
+    <text x="108" y="85" font-size="21" letter-spacing="1.1">@xxwtiancai</text>
+    <text class="name" x="50" y="166" font-size="74" fill="#f5f8f0">Xiongwei Xiao</text>
+    <text x="54" y="219" font-size="27" fill="#d3decb">Agent systems engineer</text>
+    <rect x="428" y="197" width="13" height="26"/>
+  </g>
+  <g id="trace">
+    <use href="#plus" x="580" y="40"/><use href="#plus" x="1064" y="40"/>
+    <use href="#plus" x="580" y="248"/><use href="#plus" x="1064" y="248"/>
+    <g font-size="17" letter-spacing="1.4" fill="#a8b6a6">
+      <text x="610" y="46">STRANDS SDK</text>
+      <text x="1036" y="46" text-anchor="end">PR #5474</text>
+    </g>
+    <path d="M576 139H1066" stroke="#475446" stroke-dasharray="4 6" stroke-width="2"/>
+    <rect x="669" y="128" width="232" height="22" fill="url(#hatch)"/>
+    <path d="M614 139H677C716 139 731 202 782 202H822C866 202 856 139 900 139H1020" fill="none" stroke="#bbff5a" stroke-width="4"/>
+    <path d="M677 139H802" stroke="#ff9770" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M794 130l18 18m0-18-18 18" stroke="#ff9770" stroke-width="4"/>
+    <g stroke="#c1ff61" stroke-width="3" fill="#101410">
+      <circle cx="677" cy="139" r="8"/><circle cx="822" cy="202" r="8"/>
+      <circle cx="979" cy="139" r="15" fill="#c1ff61"/>
+    </g>
+    <path d="M972 139l5 5 9-11" stroke="#101410" stroke-width="3" fill="none"/>
+    <g font-size="21" text-anchor="middle">
+      <text x="667" y="108" fill="#f5f8f0">paused</text>
+      <text x="803" y="108" fill="#ffac8c">invalid</text>
+      <text x="979" y="108" fill="#c1ff61">resumed</text>
+      <text x="822" y="237" fill="#c1ff61">retry</text>
+    </g>
+  </g>
+</svg>

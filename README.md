@@ -1,81 +1,46 @@
-<h1 align="center">Xiongwei Xiao</h1>
+[![Xiongwei Xiao · Agent systems engineer. In Strands SDK, a paused run can now resume after invalid input.](https://raw.githubusercontent.com/xxwtiancai/xxwtiancai/main/assets/resume-run.svg)](https://github.com/strands-agents/harness-sdk/pull/5474)
 
-<p align="center">
-  <strong>Building agent applications and the systems behind them.</strong>
-</p>
+I build **AI agents that can recover from mistakes**. In [Strands](https://github.com/strands-agents/harness-sdk/pull/5474), a bad reply used to erase a paused run. I changed the SDK to validate the reply before clearing the saved state. Now you can fix the input and resume the same run.
 
-<p align="center">
-  <a href="#user-content-about">About</a> &nbsp;·&nbsp;
-  <a href="#user-content-focus">Focus</a> &nbsp;·&nbsp;
-  <a href="#user-content-open-source">Open source</a> &nbsp;·&nbsp;
-  <a href="#user-content-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#user-content-contact">Contact</a>
-</p>
+[Email](mailto:xiongweixiao@foxmail.com) · [Google Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [25 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/xxwtiancai/xxwtiancai/main/assets/agent-harness-overview-v1.png" alt="Conceptual Agent Harness architecture showing the agent loop, model, context and memory, policy checks, tools and sandbox, observations, traces, and evaluation" width="900">
-</p>
+## What I’m building
 
-## About
+### [nanoRSI](https://github.com/xxwtiancai/nanoRSI) · Can an agent improve its own harness?
 
-I build **AI agent applications** and contribute to the systems behind them: **sandboxed execution**, agent SDKs, tool use, and context management. My open-source work includes improvements to credential handling in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) and proposed sandbox workspace protections in [Google ADK](https://github.com/google/adk-python/pull/7700). I am interested in the engineering details that make agents dependable in real workflows.
+I keep the model fixed and let the agent revise its prompts, memory and tool instructions. Each change leaves a trace. The judge only sees the result once the harness is frozen.
 
-My longer-term interest is in agents that can build on previous experience. I am exploring **agent memory** and **recursive self-improvement (RSI)**: how to preserve useful context, turn feedback into better behavior, and test whether an improvement holds up. Previously, I worked on video coding and visual computing.
+In [one LAB experiment](https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi#result), the mean partial score rose from **0.852 to 0.908** across 29 graded tasks. Recovering two failed runs accounted for the entire gain. The other 27 averaged **0.913** both times.
 
-## Focus
+> **Six months of ChatGPT Pro sponsored by OpenAI** through [Codex for Open Source](https://openai.com/form/codex-for-oss/). I’ll use Codex to develop and test nanoRSI.
 
-- **Agent applications** · Current work  
-  Building useful workflows around models, tools, and actions.
-- **Sandbox & execution** · Open-source work  
-  Credential handling, workspace boundaries, and controlled agent execution.
-- **Agent memory** · Exploring  
-  What should agents remember, retrieve, and carry forward across tasks?
-- **Recursive self-improvement** · Exploring  
-  How can feedback improve an agent's harness, and how do we verify the gains?
+### [ActionAnything](https://github.com/xxwtiancai/action-anything) · When should an agent ask before acting?
 
-## Open source
+I built a runtime that checks browser actions against policy before they run. It can pause for human approval and record a redacted trace for replay. [Try a dry run →](https://github.com/xxwtiancai/action-anything#quick-start)
 
-Selected contributions to the tools and infrastructure behind AI agents.
+## Merged upstream
 
-| Project | Contribution | Stars |
-| :--- | :--- | ---: |
-| **[Strands Agents Harness SDK](https://github.com/strands-agents/harness-sdk)** | Preserve structured output during history offloading.<br><sub>Merged · [#5429](https://github.com/strands-agents/harness-sdk/pull/5429)</sub> | [★ 8,998](https://github.com/strands-agents/harness-sdk/stargazers) |
-| **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** | Harden C# and Kotlin SDK credential handling.<br><sub>Merged · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375)</sub> | [★ 16,278](https://github.com/opensandbox-group/OpenSandbox/stargazers) |
-| **[MOMO CODE](https://github.com/momozi1996/momo-code)** | Keep graph execution slots busy as tasks finish.<br><sub>Merged · [#12](https://github.com/momozi1996/momo-code/pull/12)</sub> | [★ 1,107](https://github.com/momozi1996/momo-code/stargazers) |
-| **[Google ADK](https://github.com/google/adk-python)** | Contain relative paths within sandbox workspaces.<br><sub>Open PR · [#7700](https://github.com/google/adk-python/pull/7700)</sub> | [★ 22,047](https://github.com/google/adk-python/stargazers) |
-| **[OpenHands SDK](https://github.com/OpenHands/software-agent-sdk)** | Expose MCP resources and prompts in the SDK.<br><sub>Open PR · [#6196](https://github.com/OpenHands/software-agent-sdk/pull/6196)</sub> | [★ 1,322](https://github.com/OpenHands/software-agent-sdk/stargazers) |
-| **[Qwen Code](https://github.com/QwenLM/qwen-code)** | Share compression cache for equivalent model selections.<br><sub>Open PR · [#15318](https://github.com/QwenLM/qwen-code/pull/15318)</sub> | [★ 28,821](https://github.com/QwenLM/qwen-code/stargazers) |
+[**25 PRs · 6 projects**](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests) · December 2026
 
-<sub>Repository stars and PR status checked on October 30, 2026.</sub>
+- **Qwen Code** · After a truncated write, [show the model its token budget](https://github.com/QwenLM/qwen-code/pull/16632). [Reuse the compression cache](https://github.com/QwenLM/qwen-code/pull/15318) when two selectors resolve to the same route.
+- **OpenSandbox** · [Strip credentials on cross-origin redirects](https://github.com/opensandbox-group/OpenSandbox/pull/2183) and [respect tenant API keys in Python](https://github.com/opensandbox-group/OpenSandbox/pull/4108).
+- **OpenHands** · [Retry empty HTTP 200 responses](https://github.com/OpenHands/software-agent-sdk/pull/6178) before they enter the conversation and trigger false stuck-loop detection.
+- **StarDive** · Route ambiguous commands like [“open the folder”](https://github.com/starixs/StarDive/pull/274) to the planner instead of opening a folder literally named `folder`.
+- **MOMO CODE** · [Schedule the next ready task](https://github.com/momozi1996/momo-code/pull/12) as soon as a slot opens, even while slower siblings are running.
+- **Strands Agents** · [Preserve structured output](https://github.com/strands-agents/harness-sdk/pull/5429) before moving conversation history out of context.
 
-[Browse my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Axxwtiancai+-user%3Axxwtiancai)
+<details>
+<summary>All 25 pull requests by repository</summary>
 
-## Projects
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) · [#17253](https://github.com/QwenLM/qwen-code/pull/17253) · [#16632](https://github.com/QwenLM/qwen-code/pull/16632) · [#16573](https://github.com/QwenLM/qwen-code/pull/16573) · [#15318](https://github.com/QwenLM/qwen-code/pull/15318) · [#14561](https://github.com/QwenLM/qwen-code/pull/14561) · [#14482](https://github.com/QwenLM/qwen-code/pull/14482) · [#13885](https://github.com/QwenLM/qwen-code/pull/13885)
+- [momozi1996/momo-code](https://github.com/momozi1996/momo-code) · [#13](https://github.com/momozi1996/momo-code/pull/13) · [#12](https://github.com/momozi1996/momo-code/pull/12) · [#11](https://github.com/momozi1996/momo-code/pull/11) · [#6](https://github.com/momozi1996/momo-code/pull/6) · [#5](https://github.com/momozi1996/momo-code/pull/5) · [#4](https://github.com/momozi1996/momo-code/pull/4)
+- [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) · [#4108](https://github.com/opensandbox-group/OpenSandbox/pull/4108) · [#2764](https://github.com/opensandbox-group/OpenSandbox/pull/2764) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2179](https://github.com/opensandbox-group/OpenSandbox/pull/2179)
+- [starixs/StarDive](https://github.com/starixs/StarDive) · [#282](https://github.com/starixs/StarDive/pull/282) · [#276](https://github.com/starixs/StarDive/pull/276) · [#274](https://github.com/starixs/StarDive/pull/274)
+- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) · [#5474](https://github.com/strands-agents/harness-sdk/pull/5474) · [#5429](https://github.com/strands-agents/harness-sdk/pull/5429)
+- [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) · [#6178](https://github.com/OpenHands/software-agent-sdk/pull/6178)
 
-### [ActionAnything](https://github.com/xxwtiancai/action-anything)
+</details>
 
-An action execution layer for an agent harness: normalize and validate proposals, apply policy and required approval, execute permitted actions, and record redacted traces. Model calls and deployment isolation stay with the host application.
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/xxwtiancai/xxwtiancai/main/assets/actionanything-harness-v1.png" alt="ActionAnything: host application to normalization and validation, policy and approval, executor, and result; policy outcomes and execution feed a redacted trace" width="900">
-</p>
-
-[Code & documentation →](https://github.com/xxwtiancai/action-anything)
-
-### [nanoRSI](https://github.com/xxwtiancai/nanoRSI)
-
-An auditable loop for improving a harness around a frozen model. Candidate changes are proposed, probed, contrasted, and composed from execution evidence; scoring happens only after freeze.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/xxwtiancai/xxwtiancai/main/assets/nanorsi-harness-v1.png" alt="nanoRSI: frozen model and editable harness; propose, probe, contrast, and compose during evolution; freeze before judging; evidence recorded in a ledger" width="900">
-</p>
-
-[Code & documentation →](https://github.com/xxwtiancai/nanoRSI)
-
-## Contact
-
-For conversations about agent applications, sandboxes, memory, or self-improvement:
-
-[**Google Scholar**](https://scholar.google.com/citations?user=DkE_w7wAAAAJ)
-
-[**xiongweixiao@foxmail.com**](mailto:xiongweixiao@foxmail.com) &nbsp;·&nbsp; [**xiongweixiaoxxw@gmail.com**](mailto:xiongweixiaoxxw@gmail.com)
+Previously, I worked on [video coding and visual computing](https://scholar.google.com/citations?user=DkE_w7wAAAAJ). Reach me at [xiongweixiao@foxmail.com](mailto:xiongweixiao@foxmail.com) or [xiongweixiaoxxw@gmail.com](mailto:xiongweixiaoxxw@gmail.com).
