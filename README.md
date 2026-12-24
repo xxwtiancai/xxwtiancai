@@ -1,46 +1,102 @@
-[![Xiongwei Xiao · Agent systems engineer. In Strands SDK, a paused run can now resume after invalid input.](https://raw.githubusercontent.com/xxwtiancai/xxwtiancai/main/assets/resume-run.svg)](https://github.com/strands-agents/harness-sdk/pull/5474)
+# Hi, I’m Xiongwei Xiao 👋
 
-I build **AI agents that can recover from mistakes**. In [Strands](https://github.com/strands-agents/harness-sdk/pull/5474), a bad reply used to erase a paused run. I changed the SDK to validate the reply before clearing the saved state. Now you can fix the input and resume the same run.
+I’m an **AI engineer at Tencent**. I build **agent harnesses** for coding and computer use. I’m interested in how agents decide what to remember, which tools to use and when to ask for help.
 
-[Email](mailto:xiongweixiao@foxmail.com) · [Google Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [25 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
+I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwen-code), sandbox SDKs in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) and voice control in [StarDive](https://github.com/starixs/StarDive). I also maintain [nanoRSI](https://github.com/xxwtiancai/nanoRSI), where I study how agents can improve their own harnesses.
 
-## What I’m building
+[🎓 Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [✉️ Email](mailto:xiongweixiao@foxmail.com) · [🔀 26 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
 
-### [nanoRSI](https://github.com/xxwtiancai/nanoRSI) · Can an agent improve its own harness?
+<img src="assets/harbour.png" width="100%" alt="An engineer and a small robot overlooking Victoria Harbour at dusk">
 
-I keep the model fixed and let the agent revise its prompts, memory and tool instructions. Each change leaves a trace. The judge only sees the result once the harness is frozen.
+## 🔭 What I work on
 
-In [one LAB experiment](https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi#result), the mean partial score rose from **0.852 to 0.908** across 29 graded tasks. Recovering two failed runs accounted for the entire gain. The other 27 averaged **0.913** both times.
+- 🧠 **Memory & context engineering** · Deciding what to retain across sessions and retrieve for each task.
+- 🖥️ **Computer use** · Turning voice and screen input into actions people can review and approve.
+- 🧩 **Multi-agent systems** · Scheduling work, loading Skills on demand and connecting tools through MCP.
+- 🧬 **Recursive self-improvement** · Testing changes to an agent’s instructions with the model held fixed.
 
-> **Six months of ChatGPT Pro sponsored by OpenAI** through [Codex for Open Source](https://openai.com/form/codex-for-oss/). I’ll use Codex to develop and test nanoRSI.
+<p>
+  <img src="assets/badges/python.svg" alt="Python">
+  <img src="assets/badges/typescript.svg" alt="TypeScript">
+  <img src="assets/badges/go.svg" alt="Go">
+  <img src="assets/badges/kotlin.svg" alt="Kotlin">
+  <img src="assets/badges/javascript.svg" alt="JavaScript">
+  <img src="assets/badges/docker.svg" alt="Docker">
+  <img src="assets/badges/git.svg" alt="Git">
+  <img src="assets/badges/mcp.svg" alt="MCP">
+</p>
 
-### [ActionAnything](https://github.com/xxwtiancai/action-anything) · When should an agent ask before acting?
+## 🚀 Featured projects
 
-I built a runtime that checks browser actions against policy before they run. It can pause for human approval and record a redacted trace for replay. [Try a dry run →](https://github.com/xxwtiancai/action-anything#quick-start)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/xxwtiancai/nanoRSI"><img width="100%" src="assets/nanorsi.png" alt="The nanoRSI robot studying a blueprint of itself"></a>
+<h3><img src="assets/logos/nanorsi.png" width="24" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/nanoRSI">nanoRSI</a></h3>
+<p>A lab for recursive self-improvement (RSI) with a fixed model and an editable harness.</p>
+<a href="https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi">Results</a> · <a href="https://github.com/xxwtiancai/nanoRSI/tree/main/docs/research/notes">Notes</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/xxwtiancai/action-anything"><img width="100%" src="assets/action-anything.png" alt="A robotic hand confirming a browser action"></a>
+<h3><a href="https://github.com/xxwtiancai/action-anything">ActionAnything</a></h3>
+<p>A browser agent runtime with policy checks, human approval and replayable traces.</p>
+<a href="https://github.com/xxwtiancai/action-anything#quick-start">Dry run</a> · <a href="https://github.com/xxwtiancai/action-anything">Source</a>
+</td>
+</tr>
+</table>
 
-## Merged upstream
+> **OpenAI** sponsored six months of ChatGPT Pro through [Codex for Open Source](https://openai.com/form/codex-for-oss/). I’ll use Codex to develop and test **nanoRSI**.
 
-[**25 PRs · 6 projects**](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests) · December 2026
+## 🛠️ Open source contributions
 
-- **Qwen Code** · After a truncated write, [show the model its token budget](https://github.com/QwenLM/qwen-code/pull/16632). [Reuse the compression cache](https://github.com/QwenLM/qwen-code/pull/15318) when two selectors resolve to the same route.
-- **OpenSandbox** · [Strip credentials on cross-origin redirects](https://github.com/opensandbox-group/OpenSandbox/pull/2183) and [respect tenant API keys in Python](https://github.com/opensandbox-group/OpenSandbox/pull/4108).
-- **OpenHands** · [Retry empty HTTP 200 responses](https://github.com/OpenHands/software-agent-sdk/pull/6178) before they enter the conversation and trigger false stuck-loop detection.
-- **StarDive** · Route ambiguous commands like [“open the folder”](https://github.com/starixs/StarDive/pull/274) to the planner instead of opening a folder literally named `folder`.
-- **MOMO CODE** · [Schedule the next ready task](https://github.com/momozi1996/momo-code/pull/12) as soon as a slot opens, even while slower siblings are running.
-- **Strands Agents** · [Preserve structured output](https://github.com/strands-agents/harness-sdk/pull/5429) before moving conversation history out of context.
+### Computer Use
+
+<img src="assets/logos/stardive.png" width="26" align="absmiddle" alt=""> **[StarDive](https://github.com/starixs/StarDive)** &nbsp; `3 merged` &nbsp; Voice control
+
+- Improved [voice intent detection](https://github.com/starixs/StarDive/pull/276) and sent ambiguous commands like [“open the folder”](https://github.com/starixs/StarDive/pull/274) to the planner.
+- Fixed [screen frame timing](https://github.com/starixs/StarDive/pull/282) so a slow send doesn’t add an extra delay between frames.
+
+<img src="assets/logos/mini.png" width="24" align="absmiddle" alt=""> **[MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)** &nbsp; `Open PRs` &nbsp; [Action parsing](https://github.com/MiG-NJU/MiniSkydive/pull/103) · [Repeated scrolling](https://github.com/MiG-NJU/MiniSkydive/pull/101) · [Screenshot retention](https://github.com/MiG-NJU/MiniSkydive/pull/94)
+
+### Coding agents & infrastructure
+
+<img src="assets/logos/qwen.svg" width="24" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)** &nbsp; `8 merged` &nbsp; Memory & context
+
+- Decoupled CLI output from [memory updates](https://github.com/QwenLM/qwen-code/pull/13885). Reused the [compression cache](https://github.com/QwenLM/qwen-code/pull/15318) across equivalent settings.
+- Exposed [token limits](https://github.com/QwenLM/qwen-code/pull/16632) on truncated writes and cached [gitignore rules](https://github.com/QwenLM/qwen-code/pull/21845) across directories.
+
+<img src="assets/logos/sandbox.svg" width="24" align="absmiddle" alt=""> **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** &nbsp; `6 merged` &nbsp; SDKs
+
+- Fixed API key handling in [Python](https://github.com/opensandbox-group/OpenSandbox/pull/4108), [Go](https://github.com/opensandbox-group/OpenSandbox/pull/2764), [Kotlin](https://github.com/opensandbox-group/OpenSandbox/pull/2375) and [C#](https://github.com/opensandbox-group/OpenSandbox/pull/2372). Kept credentials off [cross-origin redirects](https://github.com/opensandbox-group/OpenSandbox/pull/2183) in C#.
+- Released [JavaScript interpreter streams](https://github.com/opensandbox-group/OpenSandbox/pull/2179) when callers stop reading early.
+
+<img src="assets/logos/momo.png" width="26" align="absmiddle" alt=""> **[MOMO CODE](https://github.com/momozi1996/momo-code)** &nbsp; `6 merged` &nbsp; Scheduling & Skills
+
+- [Scheduled ready tasks](https://github.com/momozi1996/momo-code/pull/12) as soon as a worker was free and added [repeat trials](https://github.com/momozi1996/momo-code/pull/13) to catch unreliable skills.
+
+<img src="assets/logos/openhands.svg" width="24" align="absmiddle" alt=""> **[OpenHands SDK](https://github.com/OpenHands/software-agent-sdk)** &nbsp; `1 merged` &nbsp; Reliability
+
+- Retried [empty model responses](https://github.com/OpenHands/software-agent-sdk/pull/6178) before they could make an agent appear stuck.
+
+🔌 **MCP** &nbsp; `Open PRs` &nbsp; [Qwen Code Skills](https://github.com/QwenLM/qwen-code/pull/17323) · [OpenSandbox pause/resume](https://github.com/opensandbox-group/OpenSandbox/pull/4143) · [OpenHands resources](https://github.com/OpenHands/software-agent-sdk/pull/6196)
+
+## 📊 GitHub activity
+
+<a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&amp;type=pullrequests">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/merges-mobile.svg">
+  <img width="100%" src="assets/merges.svg" alt="26 merged PRs across 6 public repositories through December 24, 2026. October 10, November 8, December 8.">
+</picture>
+</a>
 
 <details>
-<summary>All 25 pull requests by repository</summary>
+<summary>All 26 merged PRs by repository</summary>
 
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) · [#17253](https://github.com/QwenLM/qwen-code/pull/17253) · [#16632](https://github.com/QwenLM/qwen-code/pull/16632) · [#16573](https://github.com/QwenLM/qwen-code/pull/16573) · [#15318](https://github.com/QwenLM/qwen-code/pull/15318) · [#14561](https://github.com/QwenLM/qwen-code/pull/14561) · [#14482](https://github.com/QwenLM/qwen-code/pull/14482) · [#13885](https://github.com/QwenLM/qwen-code/pull/13885)
-- [momozi1996/momo-code](https://github.com/momozi1996/momo-code) · [#13](https://github.com/momozi1996/momo-code/pull/13) · [#12](https://github.com/momozi1996/momo-code/pull/12) · [#11](https://github.com/momozi1996/momo-code/pull/11) · [#6](https://github.com/momozi1996/momo-code/pull/6) · [#5](https://github.com/momozi1996/momo-code/pull/5) · [#4](https://github.com/momozi1996/momo-code/pull/4)
-- [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) · [#4108](https://github.com/opensandbox-group/OpenSandbox/pull/4108) · [#2764](https://github.com/opensandbox-group/OpenSandbox/pull/2764) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2179](https://github.com/opensandbox-group/OpenSandbox/pull/2179)
-- [starixs/StarDive](https://github.com/starixs/StarDive) · [#282](https://github.com/starixs/StarDive/pull/282) · [#276](https://github.com/starixs/StarDive/pull/276) · [#274](https://github.com/starixs/StarDive/pull/274)
-- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) · [#5474](https://github.com/strands-agents/harness-sdk/pull/5474) · [#5429](https://github.com/strands-agents/harness-sdk/pull/5429)
-- [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) · [#6178](https://github.com/OpenHands/software-agent-sdk/pull/6178)
+- <img src="assets/logos/qwen.svg" width="18" align="absmiddle" alt=""> **[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** · [#21845](https://github.com/QwenLM/qwen-code/pull/21845) · [#17253](https://github.com/QwenLM/qwen-code/pull/17253) · [#16632](https://github.com/QwenLM/qwen-code/pull/16632) · [#16573](https://github.com/QwenLM/qwen-code/pull/16573) · [#15318](https://github.com/QwenLM/qwen-code/pull/15318) · [#14561](https://github.com/QwenLM/qwen-code/pull/14561) · [#14482](https://github.com/QwenLM/qwen-code/pull/14482) · [#13885](https://github.com/QwenLM/qwen-code/pull/13885)
+- <img src="assets/logos/sandbox.svg" width="18" align="absmiddle" alt=""> **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · [#4108](https://github.com/opensandbox-group/OpenSandbox/pull/4108) · [#2764](https://github.com/opensandbox-group/OpenSandbox/pull/2764) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2179](https://github.com/opensandbox-group/OpenSandbox/pull/2179)
+- <img src="assets/logos/momo.png" width="18" align="absmiddle" alt=""> **[momozi1996/momo-code](https://github.com/momozi1996/momo-code)** · [#13](https://github.com/momozi1996/momo-code/pull/13) · [#12](https://github.com/momozi1996/momo-code/pull/12) · [#11](https://github.com/momozi1996/momo-code/pull/11) · [#6](https://github.com/momozi1996/momo-code/pull/6) · [#5](https://github.com/momozi1996/momo-code/pull/5) · [#4](https://github.com/momozi1996/momo-code/pull/4)
+- <img src="assets/logos/stardive.png" width="18" align="absmiddle" alt=""> **[starixs/StarDive](https://github.com/starixs/StarDive)** · [#282](https://github.com/starixs/StarDive/pull/282) · [#276](https://github.com/starixs/StarDive/pull/276) · [#274](https://github.com/starixs/StarDive/pull/274)
+- <img src="assets/logos/strands.svg" width="12" align="absmiddle" alt=""> **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk)** · [#5474](https://github.com/strands-agents/harness-sdk/pull/5474) · [#5429](https://github.com/strands-agents/harness-sdk/pull/5429)
+- <img src="assets/logos/openhands.svg" width="18" align="absmiddle" alt=""> **[OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk)** · [#6178](https://github.com/OpenHands/software-agent-sdk/pull/6178)
 
 </details>
-
----
-
-Previously, I worked on [video coding and visual computing](https://scholar.google.com/citations?user=DkE_w7wAAAAJ). Reach me at [xiongweixiao@foxmail.com](mailto:xiongweixiao@foxmail.com) or [xiongweixiaoxxw@gmail.com](mailto:xiongweixiaoxxw@gmail.com).
