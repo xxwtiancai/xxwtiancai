@@ -34,15 +34,15 @@ I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwe
 <a href="https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi">Results</a> · <a href="https://github.com/xxwtiancai/nanoRSI/tree/main/docs/research/notes">Notes</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/xxwtiancai/action-anything"><img width="100%" src="https://xxwtiancai.github.io/assets/action-anything.webp?v=e4f5fe1a56" alt="A robotic hand confirming a browser action"></a>
-<h3><a href="https://github.com/xxwtiancai/action-anything">ActionAnything</a></h3>
-<p>A browser agent runtime with policy checks, human approval and replayable traces.</p>
-<a href="https://github.com/xxwtiancai/action-anything#quick-start">Dry run</a> · <a href="https://github.com/xxwtiancai/action-anything">Source</a>
+<a href="https://xxwtiancai.github.io/DeepDive/"><img width="100%" src="https://xxwtiancai.github.io/assets/deepdive.webp?v=3cdc625c2e" alt="DeepDive moving a calculation from Calculator to TextEdit on macOS"></a>
+<h3><img src="https://xxwtiancai.github.io/assets/logos/deepdive.webp?v=77b3570944" width="24" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/DeepDive">DeepDive</a></h3>
+<p>A macOS agent that works across apps, checks each action and resumes from checkpoints.</p>
+<a href="https://xxwtiancai.github.io/DeepDive/">Demo</a> · <a href="https://github.com/xxwtiancai/DeepDive">Code</a>
 </td>
 </tr>
 </table>
 
-> **OpenAI** sponsored six months of ChatGPT Pro through [Codex for Open Source](https://openai.com/form/codex-for-oss/). I’ll use Codex to develop and test **nanoRSI**.
+> **OpenAI** sponsored six months of ChatGPT Pro through [Codex for Open Source](https://openai.com/form/codex-for-oss/). I use Codex to develop and test **nanoRSI** and **DeepDive**.
 
 ## 🛠️ Open source contributions
 
