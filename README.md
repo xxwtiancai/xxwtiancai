@@ -4,7 +4,7 @@ I’m an **AI engineer at Tencent**. I build **agent harnesses** for coding and 
 
 I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwen-code), sandbox SDKs in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) and voice control in [StarDive](https://github.com/starixs/StarDive). I also maintain [nanoRSI](https://github.com/xxwtiancai/nanoRSI), where I study how agents can improve their own harnesses.
 
-[🎓 Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [✉️ Email](mailto:xiongweixiao@foxmail.com) · [🔀 32 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
+[🎓 Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [✉️ Email](mailto:xiongweixiao@foxmail.com) · [🔀 49 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://xxwtiancai.github.io/assets/harbour-960.webp?v=9185e05907">
@@ -48,8 +48,11 @@ I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwe
 
 ### Computer Use
 
-<img src="https://xxwtiancai.github.io/assets/logos/stardive.webp?v=e472399081" width="26" align="absmiddle" alt=""> **[StarDive](https://github.com/starixs/StarDive)** &nbsp; `4 merged` &nbsp; Voice control & screen streaming
+<img src="https://xxwtiancai.github.io/assets/logos/stardive.webp?v=e472399081" width="26" align="absmiddle" alt=""> **[StarDive](https://github.com/starixs/StarDive)** &nbsp; `17 merged` &nbsp; Voice control & click safety
 
+- Fixed how StarDive selects [the second-to-last button](https://github.com/starixs/StarDive/pull/489) in Chinese and [items beyond tenth](https://github.com/starixs/StarDive/pull/505) in English.
+- Matched [visible result labels](https://github.com/starixs/StarDive/pull/492) and prioritized [open menus and dialogs](https://github.com/starixs/StarDive/pull/432) over controls behind them.
+- Required [confirmation after Tab completion](https://github.com/starixs/StarDive/pull/527) when the agent can no longer verify the terminal command.
 - Improved [voice intent detection](https://github.com/starixs/StarDive/pull/276) and sent ambiguous commands like [“open the folder”](https://github.com/starixs/StarDive/pull/274) to the planner.
 - Fixed [frame timing](https://github.com/starixs/StarDive/pull/282) and [decoded smaller JPEGs](https://github.com/starixs/StarDive/pull/280) for screen previews to avoid resizing full-resolution frames.
 
@@ -57,15 +60,17 @@ I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwe
 
 ### Coding agents & infrastructure
 
-<img src="https://xxwtiancai.github.io/assets/logos/qwen.svg?v=24156c849c" width="24" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)** &nbsp; `12 merged` &nbsp; Memory, context & MCP
+<img src="https://xxwtiancai.github.io/assets/logos/qwen.svg?v=24156c849c" width="24" align="absmiddle" alt=""> **[Qwen Code](https://github.com/QwenLM/qwen-code)** &nbsp; `14 merged` &nbsp; Memory, context & MCP
 
 - Added [warnings for missing MCP dependencies](https://github.com/QwenLM/qwen-code/pull/17323) when a skill loads. Added [opt-in MCP elicitation hooks](https://github.com/QwenLM/qwen-code/pull/17358), disabled by default in the CLI.
 - Kept [background turns separate during ACP replay](https://github.com/QwenLM/qwen-code/pull/21848) and [counted token usage](https://github.com/QwenLM/qwen-code/pull/22337) for calls that finished after timeout.
 - Decoupled CLI output from [memory updates](https://github.com/QwenLM/qwen-code/pull/13885). Reused the [compression cache](https://github.com/QwenLM/qwen-code/pull/15318) across equivalent settings.
+- Translated the [daemon transcript](https://github.com/QwenLM/qwen-code/pull/18182) and [ACP process cleanup](https://github.com/QwenLM/qwen-code/pull/17254) design notes into Chinese.
 - Exposed [token limits](https://github.com/QwenLM/qwen-code/pull/16632) on truncated writes and cached [gitignore rules](https://github.com/QwenLM/qwen-code/pull/21845) across directories.
 
-<img src="https://xxwtiancai.github.io/assets/logos/sandbox.svg?v=f95a053545" width="24" align="absmiddle" alt=""> **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** &nbsp; `7 merged` &nbsp; SDKs
+<img src="https://xxwtiancai.github.io/assets/logos/sandbox.svg?v=f95a053545" width="24" align="absmiddle" alt=""> **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** &nbsp; `9 merged` &nbsp; SDKs
 
+- Prevented [duplicate requests after redirects](https://github.com/opensandbox-group/OpenSandbox/pull/4147) in C# and rejected [negative readiness timeouts](https://github.com/opensandbox-group/OpenSandbox/pull/4148) before Go sends a request.
 - Made the Go SDK [report 401 and 403 errors immediately](https://github.com/opensandbox-group/OpenSandbox/pull/4145) during default readiness checks.
 - Fixed API key handling in [Python](https://github.com/opensandbox-group/OpenSandbox/pull/4108), [Go](https://github.com/opensandbox-group/OpenSandbox/pull/2764), [Kotlin](https://github.com/opensandbox-group/OpenSandbox/pull/2375) and [C#](https://github.com/opensandbox-group/OpenSandbox/pull/2372). Kept credentials off [cross-origin redirects](https://github.com/opensandbox-group/OpenSandbox/pull/2183) in C#.
 - Released [JavaScript interpreter streams](https://github.com/opensandbox-group/OpenSandbox/pull/2179) when callers stop reading early.
@@ -84,18 +89,18 @@ I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwe
 
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&amp;type=pullrequests">
 <picture>
-  <source media="(max-width: 600px)" srcset="https://xxwtiancai.github.io/assets/profile/merges-mobile-1a1466e78b.svg">
-  <img width="100%" src="https://xxwtiancai.github.io/assets/profile/merges-ca2e2af2fe.svg" alt="32 merged PRs across 6 public repositories through December 25, 2026. October 10, November 8, December 14.">
+  <source media="(max-width: 600px)" srcset="https://xxwtiancai.github.io/assets/profile/merges-mobile-3f6d68ef77.svg">
+  <img width="100%" src="https://xxwtiancai.github.io/assets/profile/merges-ed236b4518.svg" alt="49 merged PRs across 6 public repositories through December 26, 2026 (UTC+8). October 10, November 8, December 31.">
 </picture>
 </a>
 
 <details>
-<summary>All 32 merged PRs by repository</summary>
+<summary>All 49 merged PRs by repository</summary>
 
-- <img src="https://xxwtiancai.github.io/assets/logos/qwen.svg?v=24156c849c" width="18" align="absmiddle" alt=""> **[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** · [#22337](https://github.com/QwenLM/qwen-code/pull/22337) · [#21848](https://github.com/QwenLM/qwen-code/pull/21848) · [#21845](https://github.com/QwenLM/qwen-code/pull/21845) · [#17358](https://github.com/QwenLM/qwen-code/pull/17358) · [#17323](https://github.com/QwenLM/qwen-code/pull/17323) · [#17253](https://github.com/QwenLM/qwen-code/pull/17253) · [#16632](https://github.com/QwenLM/qwen-code/pull/16632) · [#16573](https://github.com/QwenLM/qwen-code/pull/16573) · [#15318](https://github.com/QwenLM/qwen-code/pull/15318) · [#14561](https://github.com/QwenLM/qwen-code/pull/14561) · [#14482](https://github.com/QwenLM/qwen-code/pull/14482) · [#13885](https://github.com/QwenLM/qwen-code/pull/13885)
-- <img src="https://xxwtiancai.github.io/assets/logos/sandbox.svg?v=f95a053545" width="18" align="absmiddle" alt=""> **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · [#4145](https://github.com/opensandbox-group/OpenSandbox/pull/4145) · [#4108](https://github.com/opensandbox-group/OpenSandbox/pull/4108) · [#2764](https://github.com/opensandbox-group/OpenSandbox/pull/2764) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2179](https://github.com/opensandbox-group/OpenSandbox/pull/2179)
+- <img src="https://xxwtiancai.github.io/assets/logos/stardive.webp?v=e472399081" width="18" align="absmiddle" alt=""> **[starixs/StarDive](https://github.com/starixs/StarDive)** · [#527](https://github.com/starixs/StarDive/pull/527) · [#505](https://github.com/starixs/StarDive/pull/505) · [#494](https://github.com/starixs/StarDive/pull/494) · [#492](https://github.com/starixs/StarDive/pull/492) · [#489](https://github.com/starixs/StarDive/pull/489) · [#488](https://github.com/starixs/StarDive/pull/488) · [#477](https://github.com/starixs/StarDive/pull/477) · [#468](https://github.com/starixs/StarDive/pull/468) · [#440](https://github.com/starixs/StarDive/pull/440) · [#438](https://github.com/starixs/StarDive/pull/438) · [#436](https://github.com/starixs/StarDive/pull/436) · [#433](https://github.com/starixs/StarDive/pull/433) · [#432](https://github.com/starixs/StarDive/pull/432) · [#282](https://github.com/starixs/StarDive/pull/282) · [#280](https://github.com/starixs/StarDive/pull/280) · [#276](https://github.com/starixs/StarDive/pull/276) · [#274](https://github.com/starixs/StarDive/pull/274)
+- <img src="https://xxwtiancai.github.io/assets/logos/qwen.svg?v=24156c849c" width="18" align="absmiddle" alt=""> **[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** · [#22337](https://github.com/QwenLM/qwen-code/pull/22337) · [#21848](https://github.com/QwenLM/qwen-code/pull/21848) · [#21845](https://github.com/QwenLM/qwen-code/pull/21845) · [#18182](https://github.com/QwenLM/qwen-code/pull/18182) · [#17358](https://github.com/QwenLM/qwen-code/pull/17358) · [#17323](https://github.com/QwenLM/qwen-code/pull/17323) · [#17254](https://github.com/QwenLM/qwen-code/pull/17254) · [#17253](https://github.com/QwenLM/qwen-code/pull/17253) · [#16632](https://github.com/QwenLM/qwen-code/pull/16632) · [#16573](https://github.com/QwenLM/qwen-code/pull/16573) · [#15318](https://github.com/QwenLM/qwen-code/pull/15318) · [#14561](https://github.com/QwenLM/qwen-code/pull/14561) · [#14482](https://github.com/QwenLM/qwen-code/pull/14482) · [#13885](https://github.com/QwenLM/qwen-code/pull/13885)
+- <img src="https://xxwtiancai.github.io/assets/logos/sandbox.svg?v=f95a053545" width="18" align="absmiddle" alt=""> **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · [#4148](https://github.com/opensandbox-group/OpenSandbox/pull/4148) · [#4147](https://github.com/opensandbox-group/OpenSandbox/pull/4147) · [#4145](https://github.com/opensandbox-group/OpenSandbox/pull/4145) · [#4108](https://github.com/opensandbox-group/OpenSandbox/pull/4108) · [#2764](https://github.com/opensandbox-group/OpenSandbox/pull/2764) · [#2375](https://github.com/opensandbox-group/OpenSandbox/pull/2375) · [#2372](https://github.com/opensandbox-group/OpenSandbox/pull/2372) · [#2183](https://github.com/opensandbox-group/OpenSandbox/pull/2183) · [#2179](https://github.com/opensandbox-group/OpenSandbox/pull/2179)
 - <img src="https://xxwtiancai.github.io/assets/logos/momo.webp?v=097f35e466" width="18" align="absmiddle" alt=""> **[momozi1996/momo-code](https://github.com/momozi1996/momo-code)** · [#13](https://github.com/momozi1996/momo-code/pull/13) · [#12](https://github.com/momozi1996/momo-code/pull/12) · [#11](https://github.com/momozi1996/momo-code/pull/11) · [#6](https://github.com/momozi1996/momo-code/pull/6) · [#5](https://github.com/momozi1996/momo-code/pull/5) · [#4](https://github.com/momozi1996/momo-code/pull/4)
-- <img src="https://xxwtiancai.github.io/assets/logos/stardive.webp?v=e472399081" width="18" align="absmiddle" alt=""> **[starixs/StarDive](https://github.com/starixs/StarDive)** · [#282](https://github.com/starixs/StarDive/pull/282) · [#280](https://github.com/starixs/StarDive/pull/280) · [#276](https://github.com/starixs/StarDive/pull/276) · [#274](https://github.com/starixs/StarDive/pull/274)
 - <img src="https://xxwtiancai.github.io/assets/logos/strands.svg?v=72122f2caf" width="12" align="absmiddle" alt=""> **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk)** · [#5474](https://github.com/strands-agents/harness-sdk/pull/5474) · [#5429](https://github.com/strands-agents/harness-sdk/pull/5429)
 - <img src="https://xxwtiancai.github.io/assets/logos/openhands.svg?v=c932042b36" width="18" align="absmiddle" alt=""> **[OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk)** · [#6178](https://github.com/OpenHands/software-agent-sdk/pull/6178)
 
