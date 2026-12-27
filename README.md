@@ -1,6 +1,6 @@
 # Hi, I’m Xiongwei Xiao 👋
 
-I’m an **AI engineer at Tencent**. I build **agent harnesses** for coding and computer use. I’m interested in how agents decide what to remember, which tools to use and when to ask for help.
+I’m an **AI engineer at a major internet company**. I build **agent harnesses** for coding and computer use. I’m interested in how agents decide what to remember, which tools to use and when to ask for help.
 
 I’ve worked on memory and context in [Qwen Code](https://github.com/QwenLM/qwen-code), sandbox SDKs in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) and voice control in [StarDive](https://github.com/starixs/StarDive). I also maintain [nanoRSI](https://github.com/xxwtiancai/nanoRSI), where I study how agents can improve their own harnesses.
 
