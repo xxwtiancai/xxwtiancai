@@ -2,7 +2,7 @@
 
 I’m an **AI engineer at a major internet company**. I build **agent harnesses** for coding and computer use. I’m interested in how agents decide what to remember, which tools to use and when to ask for help.
 
-I’m a **[StarDive](https://github.com/starixs/StarDive) collaborator** working on voice commands and on-screen controls. I also contribute to [Qwen Code](https://github.com/QwenLM/qwen-code) and [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox), and maintain [nanoRSI](https://github.com/xxwtiancai/nanoRSI) and [DeepDive](https://github.com/xxwtiancai/DeepDive).
+I’m a **[StarDive](https://github.com/starixs/StarDive) collaborator** working on voice commands and on-screen controls. I also contribute to [Qwen Code](https://github.com/QwenLM/qwen-code) and [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox), and maintain [nanoRSI](https://github.com/xxwtiancai/nanoRSI), [DeepDive](https://github.com/xxwtiancai/DeepDive) and [AgentKernel](https://github.com/xxwtiancai/AgentKernel).
 
 [🎓 Scholar](https://scholar.google.com/citations?user=DkE_w7wAAAAJ) · [✉️ Email](mailto:xiongweixiao@foxmail.com) · [🔀 60 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Axxwtiancai+-user%3Axxwtiancai&type=pullrequests)
 
@@ -27,18 +27,26 @@ I’m a **[StarDive](https://github.com/starixs/StarDive) collaborator** working
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/xxwtiancai/nanoRSI"><img width="100%" src="https://xxwtiancai.github.io/assets/nanorsi.webp?v=ff492e5cb1" alt="The nanoRSI robot studying a blueprint of itself"></a>
-<h3><img src="https://xxwtiancai.github.io/assets/profile/nanorsi-c46398f6c7.webp" width="24" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/nanoRSI">nanoRSI</a></h3>
-<p>A lab for recursive self-improvement (RSI) with a fixed model and an editable harness.</p>
-<a href="https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi">Results</a> · <a href="https://github.com/xxwtiancai/nanoRSI/tree/main/docs/research/notes">Notes</a>
+<p><strong><img src="https://xxwtiancai.github.io/assets/profile/nanorsi-c46398f6c7.webp" width="20" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/nanoRSI">nanoRSI</a></strong></p>
+<p>Test how agents improve their own harnesses.</p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://xxwtiancai.github.io/DeepDive/"><img width="100%" src="https://xxwtiancai.github.io/assets/deepdive.webp?v=3cdc625c2e" alt="DeepDive moving a calculation from Calculator to TextEdit on macOS"></a>
-<h3><img src="https://xxwtiancai.github.io/assets/logos/deepdive.webp?v=77b3570944" width="24" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/DeepDive">DeepDive</a></h3>
-<p>A macOS agent that works across apps, checks each action and resumes from checkpoints.</p>
-<a href="https://xxwtiancai.github.io/DeepDive/">Demo</a> · <a href="https://github.com/xxwtiancai/DeepDive">Code</a>
+<p><strong><img src="https://xxwtiancai.github.io/assets/logos/deepdive.webp?v=77b3570944" width="20" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/DeepDive">DeepDive</a></strong></p>
+<p>A macOS agent that verifies each action.</p>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/xxwtiancai/AgentKernel"><img width="100%" src="https://xxwtiancai.github.io/assets/agentkernel.webp?v=9978073099" alt="The AgentKernel fox scheduling jobs on a shared CPU"></a>
+<p><strong><img src="https://xxwtiancai.github.io/assets/logos/agentkernel.svg?v=2ecb1a8ad8" width="20" align="absmiddle" alt=""> <a href="https://github.com/xxwtiancai/AgentKernel">AgentKernel</a></strong></p>
+<p>A local build and test queue for coding agents.</p>
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/xxwtiancai/nanoRSI/tree/main/examples/results/harness2-lab-nanorsi">Results</a> · <a href="https://github.com/xxwtiancai/nanoRSI/tree/main/docs/research/notes">Notes</a></td>
+<td><a href="https://xxwtiancai.github.io/DeepDive/">Demo</a> · <a href="https://github.com/xxwtiancai/DeepDive">Code</a></td>
+<td><a href="https://github.com/xxwtiancai/AgentKernel/blob/main/docs/usage.md">Guide</a> · <a href="https://github.com/xxwtiancai/AgentKernel">Code</a></td>
 </tr>
 </table>
 
